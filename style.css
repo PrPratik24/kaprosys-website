@@ -418,9 +418,181 @@ footer{
     line-height:1.7;
 }
 
-/* MOBILE */
+/* =========================
+   FINAL MOBILE FIX
+========================= */
 
-@media(max-width:992px){
+@media screen and (max-width: 768px){
+
+    /* BODY */
+
+    body{
+        overflow-x:hidden;
+    }
+
+    /* HEADER */
+
+    .top-bar{
+        padding:15px 20px;
+    }
+
+    .logo-section{
+        gap:12px;
+    }
+
+    .logo{
+        width:55px;
+    }
+
+    .logo-section h2{
+        font-size:18px;
+    }
+
+    .country{
+        font-size:11px;
+    }
+
+    /* NAVBAR */
+
+    .nav-bar{
+        gap:20px;
+        padding:15px 10px;
+        flex-wrap:wrap;
+    }
+
+    .nav-bar a,
+    .dropbtn{
+        font-size:15px;
+    }
+
+    .dropdown-content{
+        min-width:220px;
+    }
+
+    /* HERO */
+
+    .hero{
+        height:550px;
+        padding:20px;
+        background-position:center;
+    }
+
+    .hero-box{
+        width:100%;
+        padding:0 10px;
+    }
+
+    .hero-box h1{
+        font-size:28px;
+        line-height:1.2;
+    }
+
+    .hero-box h2{
+        font-size:22px;
+    }
+
+    .hero-box p{
+        font-size:16px;
+        line-height:1.8;
+    }
+
+    /* SECTION */
+
+    .section{
+        padding:50px 20px;
+    }
+
+    /* SERVICES */
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+    .service-card{
+        padding:25px;
+    }
+
+    /* ABOUT SECTION FIX */
+
+    .about-section{
+
+        flex-direction:column;
+
+        padding:50px 20px;
+
+        gap:30px;
+    }
+
+    .about-image{
+        width:100%;
+    }
+
+    .about-image img{
+
+        width:100%;
+
+        max-width:100%;
+    }
+
+    .about-content{
+
+        width:100%;
+
+        text-align:left;
+    }
+
+    /* FUTURE */
+
+    .future-section{
+        height:300px;
+        padding:20px;
+    }
+
+    .future-content h2{
+        font-size:32px;
+    }
+
+    .future-content p{
+        font-size:16px;
+    }
+
+    /* WHY */
+
+    .why-grid{
+        grid-template-columns:1fr;
+    }
+
+    .why-card{
+        padding:25px;
+    }
+
+    /* CONTACT */
+
+    .contact-wrapper{
+        width:100%;
+    }
+
+    .contact-form{
+        width:100%;
+        padding:25px;
+        box-sizing:border-box;
+    }
+
+    input,
+    textarea{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    /* FOOTER */
+
+    footer{
+        width:100%;
+        padding:20px 10px;
+        box-sizing:border-box;
+    }
+
+    /* SERVICES PAGE */
 
     .services-page{
         padding:50px 20px;
@@ -438,16 +610,27 @@ footer{
     }
 
     .service-row img{
+        width:100%;
         max-width:100%;
         height:auto;
     }
 
     .service-content h2{
-        font-size:32px;
+        font-size:30px;
     }
 
     .service-content p{
         font-size:16px;
+    }
+
+    /* ABOUT PAGE */
+
+    .about-page{
+        padding:40px 20px;
+    }
+
+    .mission-grid{
+        grid-template-columns:1fr;
     }
 
 }
