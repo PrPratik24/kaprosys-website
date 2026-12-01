@@ -1,0 +1,3 @@
+Contact: mailto:hello@kaprosys.in
+Preferred-Languages: en
+Canonical: https://kaprosys.in/.well-known/security.txt
