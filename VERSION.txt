@@ -1,0 +1,3 @@
+6227519aa4db7c86d18cfd7c9bf490fbc473df03
+2026-12-01T09:59:46Z
+package: kaprosys-website-latest.zip
